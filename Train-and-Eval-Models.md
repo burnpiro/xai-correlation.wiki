@@ -39,7 +39,7 @@ python test_model.py --model_version=resnet18 --dataset=edible-plants --dataset=
 - `dataset`: version of the dataset [`edible-plants`, `food101`, `marvel`, `plant-data`, `stanford-dogs`]
 - `weights`: (optional) path to `.pth` file with saved model, if none pasted then default one is used (`models/evals/{model_version}-{dataset}-{train_skip}.pth`) (this option doesn't work if multiple datasets are selected)
 
-Each test is going to produce **3 files**:
+Each test is going to produce **3 files** in `models/evals`:
 - `{model_version}-{dataset}-{version}.csv` - `.csv` file with F1 and Acc value
 - `{model_version}-{dataset}-{version}.txt` - text file with full classification report, saved as latex
 - `{model_version}-{dataset}-{version}.png` - confussion matrix
