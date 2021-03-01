@@ -17,7 +17,7 @@ This way you'll train two resnet18 models (one for each dataset). Each model is 
 **Model validation is always done on full test dataset**
 
 ##### Parameters:
-- `model_version`: version of the model [`resnet18`, `resnet50`]
+- `model_version`: version of the model [`resnet18`, `resnet50`, `efficientnet`]
 - `dataset`: version of the dataset [`edible-plants`, `food101`, `marvel`, `plant-data`, `stanford-dogs`]
 
 #### Saved Model output:
@@ -35,7 +35,7 @@ python test_model.py --model_version=resnet18 --dataset=edible-plants --dataset=
 ```
 
 ##### Parameters:
-- `model_version`: version of the model [`resnet18`, `resnet50`]
+- `model_version`: version of the model [`resnet18`, `resnet50`, `efficientnet`]
 - `dataset`: version of the dataset [`edible-plants`, `food101`, `marvel`, `plant-data`, `stanford-dogs`]
 - `weights`: (optional) path to `.pth` file with saved model, if none pasted then default one is used (`models/evals/{model_version}-{dataset}-{train_skip}.pth`) (this option doesn't work if multiple datasets are selected)
 
