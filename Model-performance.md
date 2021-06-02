@@ -1,0 +1,5 @@
+![f1-scores](https://github.com/burnpiro/xai-correlation/blob/master/prints/edible-plants-f1.jpg)
+![f1-scores](https://github.com/burnpiro/xai-correlation/blob/master/prints/food101-f1.jpg)
+![f1-scores](https://github.com/burnpiro/xai-correlation/blob/master/prints/marvel-f1.jpg)
+![f1-scores](https://github.com/burnpiro/xai-correlation/blob/master/prints/plant-data-f1.jpg)
+![f1-scores](https://github.com/burnpiro/xai-correlation/blob/master/prints/stanford-dogs-f1.jpg)
