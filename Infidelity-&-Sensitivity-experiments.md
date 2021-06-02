@@ -24,7 +24,7 @@ python measure_model.py --model_version=efficientnet --method=saliency --method=
 ```
 
 ##### Parameters:
-- `model_version`: version of the model [`resnet18`, `resnet50`, `efficientnet`, `densenet`]
+- `model_version`: version of the model [`resnet18`, `efficientnet`, `densenet`]
 - `dataset`: (optional) version of the dataset [`edible-plants`, `food101`, `marvel`, `plant-data`, `stanford-dogs`] if `None` then all versions are tested (`--weights` parameter is ignored)
 - `train_skip`: (optional, default `None`) version of the train dataset size [`100%`, `80%`, `60%`, `40%`, `20%`], if `None` then all versions are tested (`--weights` parameter is ignored)
   - `method`: method to test [`ig`, `saliency`, `gradcam`, `deconv`, `gradshap`, `gbp`]
