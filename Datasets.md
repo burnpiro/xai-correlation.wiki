@@ -1,5 +1,3 @@
-## Datasets
-
 Extract all datasets into `./data` directory.
 
 * `Stanford Dogs Dataset` - [Stanford Dogs Dataset](https://www.kaggle.com/jessicali9530/stanford-dogs-dataset) (change folder name into `Stanford_Dogs_Dataset`)
