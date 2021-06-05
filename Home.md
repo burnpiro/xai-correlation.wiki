@@ -8,4 +8,4 @@
 - [Augmentation results](https://github.com/burnpiro/xai-correlation/wiki/Augmentation-results)
 - [Augmentation comparison samples](https://github.com/burnpiro/xai-correlation/wiki/Augmentation-comparison-samples)
 - [Infidelity & Sensitivity experiments](https://github.com/burnpiro/xai-correlation/wiki/Infidelity-&-Sensitivity-experiments)
-- [Infidelity & Sensitivity results]
+- [Infidelity & Sensitivity results](https://github.com/burnpiro/xai-correlation/wiki/Infidelity-&-Sensitivity-results)
